@@ -39,6 +39,7 @@ Every change is a config option: `payload: 'full'`, `failedPayload: 'full'`, `pi
 
 ### Fixes compared with v1.0.0
 
+- \* `ec_failed_fields` names the fields Formstack marked as invalid. The current renderer draws the error message first and marks the field a moment later; the names are now read after that.
 - \* `formstack_form_failed` fires only after a Submit attempt. v1.0.0 also fired it when Formstack checked a field as the visitor left it, for example on switching tabs mid-form.
 - \* Failed events no longer carry the visitor's email, phone, name or field values (v1.0.0 sent them).
 - \* Sensitive fields are always stripped: password, card, SSN, IBAN, API key, secret, token, CSRF and nonce. v1.0.0 had no redaction.
