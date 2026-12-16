@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.5.1-formstack.1 (2026-12-16)
+
+- \* A plain text box whose label doesn't look like a name is no longer joined into `ec_name`. When the name was collected in a plain text box, every other plain text box was added to it (for example the address: "Jane Doe 123 Test St"). The label is read only for this check: it is never sent, and no new contact keys are filled from labels. The built-in Name and Address fields work as before, and fields with no label behave exactly as before.
+- `formstack-gtm-container.json` updated to 3.5.1-formstack.1.
+
 ## 3.5.0-formstack.1 (2026-12-11)
 
 First public release. Formstack only, rebuilt on the shared tracker core used by the other listeners (privacy modes and form abandonment). Replaces the earlier private combined tracker (v1.0.0, Formstack plus a franchise CMS module).

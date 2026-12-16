@@ -5,8 +5,8 @@ import json, sys
 
 IMG = json.loads(sys.argv[1]) if len(sys.argv) > 1 else {}
 L = "https://iyrexmedia.com/gtm-form-listeners/formstack-forms/"
-JSON_URL = "https://iyrexmedia.com/wp-content/uploads/gtm-form-listeners/formstack-gtm-container-v3.5.0-formstack.1.json"
-TAG_URL = "https://iyrexmedia.com/wp-content/uploads/gtm-form-listeners/formstack-form-tracker-v3.5.0-formstack.1.gtm.txt"
+JSON_URL = "https://iyrexmedia.com/wp-content/uploads/gtm-form-listeners/formstack-gtm-container-v3.5.1-formstack.1.json"
+TAG_URL = "https://iyrexmedia.com/wp-content/uploads/gtm-form-listeners/formstack-form-tracker-v3.5.1-formstack.1.gtm.txt"
 GH = "https://github.com/Iyke76/formstack-gtm-form-tracker"
 
 

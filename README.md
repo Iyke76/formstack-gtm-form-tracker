@@ -376,6 +376,7 @@ The script uses standard browser APIs including `MutationObserver`, `localStorag
 
 ## Known limitations
 
+- Contact fields: a text field whose label doesn't look like a name (Roof Type, Project Location) is kept out of `ec_name`. A text field with no label is still treated as part of the name, so give every field a label.
 - The success event needs a thank-you page on your own domain. If the form's After Submit setting shows a Formstack-hosted message or redirects to another domain, no success fires (the interaction, failed and abandon events still work).
 - Formstack renderer markup can change. Always test on a real page before publishing GTM changes.
 - Bot or spam submissions that pass Formstack validation count as success.
@@ -395,7 +396,7 @@ Event name equals ec_tracker_initialized
 
 ## Version
 
-Current version: `3.5.0-formstack.1`
+Current version: `3.5.1-formstack.1`
 
 ## License
 
